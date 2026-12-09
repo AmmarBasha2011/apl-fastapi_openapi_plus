@@ -1,20 +1,20 @@
 {
-  "name": "fastapi_openapi_plus",
-  "package": "fastapi-openapi-plus",
-  "version": "1.0.0",
-  "title": "مكتبة fastapi_openapi_plus — مكتبة fastapi_openapi_plus للغة APL للغة APL",
-  "description": "مكتبة fastapi_openapi_plus للغة APL. كلمات عربية للغة APL تلف حزمة fastapi_openapi_plus.",
-  "entry": "fastapi_openapi_plus_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "fastapi-openapi-plus"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "fastapi_openapi_plus"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-fastapi_openapi_plus"
+ "name": "fastapi_openapi_plus",
+ "package": "fastapi-openapi-plus",
+ "version": "1.0.0",
+ "title": "مكتبة fastapi_openapi_plus للغة APL",
+ "description": "مكتبة fastapi_openapi_plus للغة APL. كلمات عربية للغة APL تلف حزمة fastapi_openapi_plus.",
+ "entry": "fastapi_openapi_plus_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "fastapi-openapi-plus"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "fastapi_openapi_plus"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-fastapi_openapi_plus"
 }
